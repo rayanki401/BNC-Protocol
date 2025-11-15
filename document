@@ -1,0 +1,53 @@
+ Project Overview
+
+This project implements a basic Client–Server architecture where both systems exchange messages using a custom-built application-level protocol. It includes server initialization, client connection, validation, structured message flow, and error handling.
+
+
+🏗 Architecture
+
+Server: Listens on a port, accepts clients, decodes protocol messages.
+Client: Connects to server, sends initial handshake, receives responses.
+Protocol: Custom format → <HEADER>|<TYPE>|<DATA>|<FOOTER>
+Flow: Connection → Handshake → Data Exchange → Termination.
+
+📡 Protocol Structure
+START|MSG_TYPE|CONTENT|END
+
+Message Types:
+HELLO → Client introduction
+ACK → Server acknowledgment
+DATA → Exchange information
+ERR → Error notification
+
+
+🔧 Features
+
+Custom protocol implementation
+Bidirectional messaging
+Error handling
+Clean folder structure
+Beginner-friendly Python code
+
+📁 Folder Structure
+
+/project-root
+│── server/
+│   └── server.py
+│── client/
+│   └── client.py
+│── protocol/
+│   └── protocol_handler.py
+│── README.md
+
+
+👨‍💻 Team Members
+
+1. Member 1 – Server Developer
+2. Member 2 – Client Developer
+3. Member 3 – Protocol Designer
+4. Member 4 – Documentation & Testing
+5. Member 5 – Architecture & Integration
+
+
+
+
